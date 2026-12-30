@@ -1,35 +1,126 @@
-# 💫 Hi 👋, I'm Surya Subramani
-**I’m a Data Science student passionate about exploring data and uncovering meaningful insights. I enjoy working with diverse datasets, building and applying data models, and creating clear, impactful visualizations. I’m always eager to learn new techniques and contribute to data-driven solutions**
 
-Email Me 👉 ✉️ **suryasubramani2006@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+<div align="center">
 
-- 🔭 **I’m currently working on:** Database Management And Visualization
-- 🌱 **I’m currently learning:** How to handle large datasets and different Data Visualization tools
+# Surya Subramani
 
+### Data Science Student | Aspiring Data Analyst | AI & ML Enthusiast
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/sury44_08) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/surya-subramani08) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suryasubramani2006@gmail.com) 
+Building practical solutions with data, code, and curiosity.
+
+<a href="https://www.linkedin.com/in/surya-subramani08">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/Surya-Subramani">
+  <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Final-year Data Science student at SIES College, Mumbai.
+- 📊 Interested in Data Analytics, Machine Learning, and Generative AI.
+- 💡 Enjoy building practical tools that solve real-world problems.
+- 🧠 Strong interest in SQL, Python, data analysis, and business intelligence.
+- 🚀 Currently exploring opportunities to grow as a Data Science and Analytics professional.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Data Analysis**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Data Visualization & BI**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Libraries & Tools**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Amazon Product Web Scraper
+**Python | BeautifulSoup | Requests | CSV**
+
+- Built a terminal-based scraper to extract product information from Amazon URLs.
+- Collects product details such as titles, prices, ratings, and review information.
+- Uses CSV exports to make product data easier to analyse and compare.
+
+[View Project](https://github.com/Surya-Subramani)
+
+### 2. ScholarGuard – AI Academic Integrity Analyzer
+**Python | NLP | Sentence Transformers | FAISS | SQLite**
+
+- Developed a document-analysis tool for identifying potential plagiarism and AI-generated writing indicators.
+- Combines semantic similarity, stylometric analysis, and perplexity-based analysis.
+- Supports PDF and DOCX documents and generates structured reports.
+
+[View Project](https://github.com/Surya-Subramani)
+
+### 3. Netflix Global Viewership Dashboard
+**Power BI | Data Cleaning | Data Visualization**
+
+- Created an interactive dashboard to explore Netflix's content catalogue.
+- Analysed content distribution across genres, countries, release years, and content types.
+- Presented findings through interactive visuals and filters.
+
+[View Project](https://github.com/Surya-Subramani/My_first_PowerBi_Dashboard)
+
+### 4. IMDb Movies Dashboard
+**Tableau | Data Visualization | Exploratory Analysis**
+
+- Built an interactive dashboard to explore IMDb movie data.
+- Used visual analysis to examine movie trends and key performance indicators.
+- Presented insights through interactive charts and filters.
+
+[View Dashboard](https://public.tableau.com/app/profile/surya.subramani1371/viz/IMDB_Dashboard_17803168803510/IMDBDashboard)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Surya-Subramani&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Surya-Subramani&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to connecting with people in Data Science, Analytics, and AI.
+
+- 💼 LinkedIn: [Surya Subramani](https://www.linkedin.com/in/surya-subramani08)
+- 💻 GitHub: [Surya-Subramani](https://github.com/Surya-Subramani)
+- 📧 Email: suryasubramani2006@gmail.com
+
+<div align="center">
+
+### *Learning. Building. Improving. One project at a time.*
+
+</div>
+
 
 <!-- Snake Game Repo View -->
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Surya-Subramani&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Surya-Subramani&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Surya-Subramani&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Surya-Subramani&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=Surya-Subramani&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
